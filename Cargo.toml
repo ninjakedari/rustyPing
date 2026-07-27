@@ -1,0 +1,11 @@
+[package]
+name = "rustyPing"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.27"         # egui framework
+egui = "0.27"
+tokio = { version = "1", features = ["process", "rt-multi-thread", "macros"] }
+regex = "1"             # for parsing ping output (simple enough, avoids heavy deps)
+chrono = "0.4"          # timestamps
